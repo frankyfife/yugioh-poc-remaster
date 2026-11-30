@@ -1,0 +1,306 @@
+cid	cid_hex	index	name_en	name_de	type	normal	efftab_joey	efftab_yugi	coderefs_joey	coderefs_yugi
+14	0x00e	858	Flame Swordsman	Flammen-Schwertkämpfer	monster/2	0	-----	-----	0	0
+22	0x016	382	The Wicked Worm Beast	Böses Wurmungeheuer	monster/1	0	-----	-----	97	71
+63	0x03f	525	Tiger Axe	Axttiger	monster/0	1	-----	-----	9	10
+66	0x042	208	Perfectly Ultimate Great Moth	Ultimative Große Motte	monster/1	0	.x...	.x...	9	8
+77	0x04d	24	Axe Raider	Axträuber	monster/0	1	-----	-----	6	5
+99	0x063	151	Battle Warrior	Faustkämpfer	monster/0	1	-----	-----	0	0
+130	0x082	118	Octoberser	Oktoberser	monster/0	1	-----	-----	4	1
+165	0x0a5	670	Mysterious Puppeteer	Mysteriöser Puppenspieler	monster/1	0	-----	-----	3	5
+174	0x0ae	907	Ancient Brain	Antiker Geist	monster/0	1	-----	-----	0	0
+216	0x0d8	800	B. Skull Dragon	Schw. Totenkopfdrache	monster/2	0	-----	-----	28	2
+255	0x0ff	46	Dimensional Warrior	Dimensionaler Krieger	monster/1	0	x....	x....	31	13
+274	0x112	1056	Ground Attacker Bugroth	Bodenangreifer Bugroth	monster/0	1	-----	-----	0	0
+291	0x123	318	Psychic Kappa	Übersinnlicher Kappa	monster/0	1	-----	-----	0	0
+306	0x132	99	Elf's Light	Elfenlicht	spell/1	0	xx..x	xx..x	3	4
+308	0x134	708	Steel Shell	Stahlhülle	spell/1	0	xx..x	xx..x	8	4
+362	0x16a	1038	Fairy's Gift	Elfengabe	monster/0	1	-----	-----	0	0
+368	0x170	80	Wall Shadow	Mauerschatten	monster/1	0	-----	-----	1	6
+385	0x181	694	Harpie's Pet Dragon	Harpies Lieblingsdrache	monster/1	0	-----	-----	1	1
+386	0x182	918	Mystic Lamp	Mystische Lampe	monster/1	0	-----	-----	2	1
+395	0x18b	105	Ocubeam	Ocubeam	monster/0	1	-----	-----	0	0
+402	0x192	1079	Leogun	Leogun	monster/0	1	-----	-----	0	0
+406	0x196	191	Machine King	Maschinenkönig	monster/1	0	-----	-----	1	1
+419	0x1a3	601	Cyber-Stein	Cyberkrug	monster/1	0	x.xx.	x.xx.	3	4
+457	0x1c9	1047	Kaminari Attack	Kaminari-Angriff	monster/2	0	-----	-----	0	1
+461	0x1cd	164	The Immortal of Thunder	Unsterblicher des Donners	monster/1	0	x.xx.	x....	4	6
+474	0x1da	220	Sinister Serpent	Böse Schlange	monster/1	0	-----	-----	1	5
+477	0x1dd	499	Insect Soldiers of the Sky	Insektensoldaten des Himmels	monster/1	0	-----	-----	2	1
+497	0x1f1	993	Morinphen	Morinphen	monster/0	1	-----	-----	0	0
+514	0x202	40	The Statue of Easter Island	Statue der Osterinsel	monster/0	1	-----	-----	4	0
+519	0x207	522	Turtle Bird	Schildkrötenvogel	monster/0	1	-----	-----	1	0
+528	0x210	823	Flame Cerebrus	Flammen-Zerberus	monster/0	1	-----	-----	0	0
+531	0x213	550	Gemini Elf	Zwillingselfen	monster/0	1	-----	-----	0	1
+536	0x218	962	Mega Thunderball	Mega-Donnerball	monster/0	1	-----	-----	0	0
+539	0x21b	440	Skelengel	Skelengel	monster/1	0	x...x	x....	2	2
+545	0x221	215	Wow Warrior	Wow-Krieger	monster/0	1	-----	-----	0	0
+579	0x243	721	Patrol Robo	Spähroboter	monster/1	0	xxx.x	xxx.x	6	5
+585	0x249	638	Greenkappa	Grünkappa	monster/1	0	xxx.x	x.x.x	5	3
+601	0x259	839	Penguin Soldier	Pinguinsoldat	monster/1	0	xx..x	xx..x	3	4
+604	0x25c	1055	Liquid Beast	Flüssige Bestie	monster/0	1	-----	-----	1	1
+631	0x277	448	Stone Ogre Grotto	Stein-Oger Grotto	monster/0	1	-----	-----	0	0
+650	0x28a	235	Kunai with Chain	Kunai mit Kette	trap/0	0	xxx.x	x.x.x	8	4
+651	0x28b	959	Magical Labyrinth	Magisches Labyrinth	spell/1	0	xxx.x	xx..x	4	3
+653	0x28d	340	Salamandra	Salamandra	spell/1	0	xx..x	xx..x	4	6
+720	0x2d0	143	Dark Magic Ritual	Dunkles magisches Ritual	spell/3	0	x.x..	x.x..	4	0
+721	0x2d1	891	Magician of Black Chaos	Magier des schwarzen Chaos	monster/3	0	-----	-----	1	2
+722	0x2d2	459	Slot Machine	Spielautomat	monster/0	1	-----	-----	0	0
+724	0x2d4	1033	Red Archery Girl	Rote Bogenschützin	monster/0	1	-----	-----	1	0
+726	0x2d6	621	Manga Ryu-Ran	Manga Ryu-Ran	monster/1	0	-----	-----	2	2
+727	0x2d7	622	Toon Mermaid	Toon-Jungfrau	monster/1	0	-----	-----	2	2
+728	0x2d8	620	Toon Summoned Skull	Herbeigerufener Toon-Schädel	monster/1	0	-----	-----	2	2
+729	0x2d9	504	Dark-Eyes Illusionist	Dunkeläugiger Zauberer	monster/1	0	xx..x	xx..x	3	2
+734	0x2de	593	Steel Ogre Grotto #2	Stahl-Oger Grotto #2	monster/0	1	-----	-----	0	0
+735	0x2df	455	Blast Sphere	Sprengbereich	monster/1	0	x.x..	-----	3	3
+737	0x2e1	885	Alpha The Magnet Warrior	Alpha, Magnetkrieger	monster/0	1	-----	-----	0	2
+740	0x2e4	1090	Lord of D.	Herr der Drachen	monster/1	0	-----	-----	3	4
+744	0x2e8	364	Panther Warrior	Pantherkrieger	monster/1	0	-----	-----	6	2
+751	0x2ef	428	Jinzo	Jinzo	monster/1	0	x....	x....	5	10
+756	0x2f4	887	Beta The Magnet Warrior	Beta, Magnetkrieger	monster/0	1	-----	-----	0	2
+759	0x2f7	806	Dark Magician Girl	Dunkle Magierin	monster/1	0	-----	-----	1	2
+760	0x2f8	1099	Alligator's Sword	Alligators Schwert	monster/0	1	-----	-----	1	0
+761	0x2f9	66	Insect Queen	Insektenkönigin	monster/1	0	-----	-----	5	4
+762	0x2fa	197	Parasite Paracide	Parasiten-Parazid	monster/1	0	x.xx.	x....	8	4
+766	0x2fe	815	Blue-Eyes Toon Dragon	Blauäugiger Toon-Drache	monster/1	0	-----	-----	6	5
+794	0x31a	605	Dunames Dark Witch	Dunames, dunkle Hexe	monster/0	1	-----	-----	0	0
+795	0x31b	133	Garnecia Elefantis	Garnecia Elefantis	monster/0	1	-----	-----	0	0
+796	0x31c	474	Total Defense Shogun	Völlige-Abwehr-Shogun	monster/1	0	-----	-----	7	4
+798	0x31e	322	Cyber-Tech Alligator	Cybertech-Alligator	monster/0	1	-----	-----	0	0
+800	0x320	886	Gamma The Magnet Warrior	Gamma, Magnetkrieger	monster/0	1	-----	-----	0	0
+808	0x328	716	Buster Blader	Buster-Klingenkämpfer	monster/1	0	-----	-----	2	2
+812	0x32c	651	Alligator's Sword Dragon	Alligators Schwertdrache	monster/2	0	-----	-----	3	3
+845	0x34d	358	Valkyrion the Magna Warrior	Walkyrion, Magna-Krieger	monster/1	0	x.xx.	x.xx.	6	8
+945	0x3b1	890	Magical Hats	Magische Hüte	trap/0	0	xxx..	x.x.x	1	4
+950	0x3b6	628	Time Machine	Zeitmaschine	trap/0	0	x.x..	x.x..	1	2
+954	0x3ba	623	Toon World	Toon-Welt	spell/2	0	x.xx.	x.xx.	6	5
+962	0x3c2	475	7 Completed	7 vollendet	spell/1	0	xx..x	xx..x	4	4
+964	0x3c4	743	Lightforce Sword	Licht-Schwert	trap/0	0	x.x..	x.x..	0	0
+966	0x3c6	654	The Flute of Summoning Dragon	Drachenrufflöte	spell/0	0	x.x..	x.x..	0	1
+967	0x3c7	929	Shield & Sword	Schild und Schwert	spell/0	0	x....	x....	3	0
+969	0x3c9	549	Chain Destruction	Kettenzerstörung	trap/0	0	xxx.x	x.x..	2	4
+990	0x3de	892	Magic-Arm Shield	Magie-Waffen-Schild	trap/0	0	xxx.x	xxx.x	4	2
+1006	0x3ee	820	Blue Medicine	Blaue Medizin	spell/0	0	x...x	x...x	0	1
+1007	0x3ef	1049	Raimei	Raimei	spell/0	0	x...x	x....	1	1
+1012	0x3f4	390	Burning Spear	Brennender Speer	spell/1	0	xx..x	xx..x	3	3
+1013	0x3f5	637	Gust Fan	Windgebläse	spell/1	0	xx..x	xx..x	3	3
+1017	0x3f9	554	Ultimate Offering	Letztes Angebot	trap/2	0	x.xx.	x.xx.	3	4
+1024	0x400	539	Soul Release	Seelenerlöser	spell/0	0	x.x.x	x.x..	5	5
+1038	0x40e	922	Magic Thorn	Magischer Dorn	trap/2	0	x....	x....	2	5
+1040	0x410	1029	Fusion Sage	Verschmelzungsweiser	spell/0	0	x.x..	x.x..	1	3
+1054	0x41e	1023	Last Will	Letzter Wille	spell/0	0	x.x..	x.x..	2	3
+1062	0x426	250	Gryphon Wing	Greifflügel	trap/0	0	x.x..	x.x..	1	3
+1090	0x442	629	Time Seal	Zeitsiegel	trap/0	0	x....	x....	0	0
+1091	0x443	703	Graverobber	Grabräuber	trap/0	0	x.x.x	x.x.x	7	4
+1092	0x444	843	Gift of The Mystical Elf	Gabe der Mystischen Elfe	trap/0	0	x....	x....	0	1
+1093	0x445	427	The Eye of Truth	Auge der Wahrheit	trap/2	0	x....	x....	1	2
+1094	0x446	332	Dust Tornado	Staubtornado	trap/0	0	xx..x	xx..x	3	0
+1095	0x447	1061	Call Of The Haunted	Ruf der Gejagten	trap/2	0	x.x.x	x.x.x	10	7
+1096	0x448	501	Solomon's Lawbook	Salomons Gesetzbuch	trap/0	0	x....	x....	0	1
+1097	0x449	552	Earthshaker	Erdrüttler	trap/0	0	x.x..	x.x.x	0	0
+1098	0x44a	845	Enchanted Javelin	Verzauberter Speer	trap/0	0	x.x..	x.x..	0	1
+1099	0x44b	232	Mirror Wall	Spiegelwand	trap/2	0	x....	x....	0	0
+1107	0x453	741	Banisher of the Light	Verbanner des Lichts	monster/1	0	-----	-----	8	24
+1111	0x457	760	Flash Assailant	Blitzangreifer	monster/1	0	-----	-----	1	1
+1112	0x458	178	Karate Man	Karate-Mann	monster/1	0	x.x..	x.x..	4	5
+1113	0x459	510	Dark Zebra	Dunkles Zebra	monster/1	0	-----	-----	1	1
+1116	0x45c	516	Spear Cretin	Speer-Idiot	monster/1	0	x.xxx	x....	7	9
+1118	0x45e	841	Boar Soldier	Eber-Soldat	monster/1	0	-----	-----	2	3
+1121	0x461	480	Ceremonial Bell	Zeremonienglocke	monster/1	0	-----	-----	1	2
+1124	0x464	305	Kotodama	Kotodama	monster/1	0	-----	-----	5	8
+1131	0x46b	831	Messenger of Peace	Friedensbote	spell/2	0	x....	x....	2	3
+1134	0x46e	636	Gust	Windstoß	trap/0	0	xxx.x	xxx.x	3	2
+1135	0x46f	985	Driving Snow	Schneetreiben	trap/0	0	xxx.x	xxx.x	3	2
+1136	0x470	177	Armored Glass	Panzerglas	trap/0	0	x.x..	x.x..	1	1
+1137	0x471	472	World Suppression	Weltunterdrückung	trap/0	0	x.x..	x.x..	0	0
+1138	0x472	917	Mystic Probe	Mystische Sonde	trap/0	0	x.x..	x.x..	0	0
+1139	0x473	230	Metal Detector	Metalldetektor	trap/0	0	x.x..	x.x..	0	0
+1140	0x474	712	Numinous Healer	Göttlicher Heiler	trap/0	0	x.x..	x.x..	2	4
+1141	0x475	763	Appropriate	Unterschlagung	trap/2	0	x.x..	x.x..	2	4
+1142	0x476	212	Forced Requisition	Zwangsanforderung	trap/2	0	x.x..	x.x..	3	3
+1145	0x479	573	DNA Surgery	DNA-Operation	trap/2	0	x...x	x...x	2	2
+1146	0x47a	52	The Regulation of Tribe	Stammesverfügung	trap/2	0	x...x	x...x	2	1
+1147	0x47b	851	Backup Soldier	Ersatzsoldat	trap/0	0	x.x.x	x.x..	2	3
+1149	0x47d	117	Major Riot	Großer Tumult	trap/0	0	x.x..	x.x..	4	1
+1150	0x47e	577	Ceasefire	Waffenstillstand	trap/0	0	x.x..	x.x..	0	2
+1151	0x47f	465	Light of Intervention	Licht der Vermittlung	trap/2	0	x....	x....	9	11
+1152	0x480	464	Respect Play	Ritterliches Spiel	trap/2	0	x....	x....	3	3
+1161	0x489	275	Inspection	Untersuchung	spell/2	0	x.xx.	x....	3	3
+1162	0x48a	229	Prohibition	Verbot	spell/2	0	x...x	x...x	8	2
+1163	0x48b	146	Morphing Jar #2	Verwandlungskrug #2	monster/1	0	x....	x....	4	3
+1165	0x48d	822	Flame Champion	Flammenmeister	monster/0	1	-----	-----	0	0
+1166	0x48e	750	Twin-Headed Fire Dragon	Doppelköpfiger Feuerdrache	monster/0	1	-----	-----	0	0
+1167	0x48f	690	Darkfire Soldier #1	Dunkler Feuersoldat #1	monster/0	1	-----	-----	0	0
+1168	0x490	932	Mr. Volcano	Mr. Volcano	monster/0	1	-----	-----	0	1
+1169	0x491	857	Darkfire Soldier #2	Dunkler Feuersoldat #2	monster/0	1	-----	-----	0	0
+1170	0x492	463	Kiseitai	Kiseitai	monster/1	0	x.x..	-----	2	4
+1171	0x493	966	Cyber Falcon	Cyberfalke	monster/0	1	-----	-----	0	0
+1173	0x495	797	Flying Kamakiri #2	Fliegender Kamakiri #2	monster/0	1	-----	-----	0	0
+1174	0x496	689	Harpie's Brother	Harpyien-Bruder	monster/0	1	-----	-----	0	0
+1178	0x49a	11	Aqua Chorus	Wasserchor	trap/2	0	x....	x....	2	4
+1179	0x49b	476	Sebek's Blessing	Sebeks Segen	spell/2	0	x.x..	x.x..	1	2
+1181	0x49d	783	Riryoku	Riryoku	spell/0	0	xxx.x	xxx.x	0	0
+1182	0x49e	1065	Sword of Dragon's Soul	Schwert der Drachenseele	spell/1	0	xx..x	xx..x	8	8
+1183	0x49f	210	Seal of the Ancients	Siegel der Alten	spell/0	0	x.xx.	x.xx.	2	2
+1201	0x4b1	748	Big Shield Gardna	Großes Schild Gardna	monster/1	0	-----	-----	1	1
+1203	0x4b3	610	Graceful Dice	Anmutiger Würfel	spell/2	0	x.x..	x.x..	3	3
+1204	0x4b4	16	Skull Dice	Totenkopfwürfel	trap/0	0	x.x..	x.x..	3	2
+1212	0x4bc	265	Dark Magic Curtain	Dunkler magischer Vorhang	spell/0	0	x.xx.	x.xx.	2	2
+1213	0x4bd	370	Mystic Box	Mystische Box	spell/0	0	xxx.x	xxx.x	1	0
+1214	0x4be	894	Magic Cylinder	Magischer Zylinder	trap/0	0	x.x..	x.x..	0	3
+1230	0x4ce	20	Nightmare's Steelcage	Albtraum-Stahlkäfig	spell/0	0	x....	x....	3	3
+1231	0x4cf	1093	Rocket Warrior	Raketenkrieger	monster/1	0	-----	-----	5	2
+1232	0x4d0	491	Multiply	Vervielfachen	spell/2	0	xxxx.	x.xx.	0	1
+1240	0x4d8	725	Berfomet	Berfomet	monster/1	0	x....	x....	5	7
+1241	0x4d9	1031	Chimera the Flying Mythical Beast	Schimäre der fliegenden mythischen Bestien	monster/2	0	x.x.x	x.x.x	4	5
+1242	0x4da	37	Beast of Gilfer	Bestie von Gilfer	monster/1	0	xx..x	xx...	10	9
+1246	0x4de	989	Copycat	Nachäffer	monster/1	0	xxx.x	x....	10	8
+1248	0x4e0	879	Makiu	Makiu	spell/0	0	xxx.x	xxxxx	1	0
+1253	0x4e5	323	Kinetic Soldier	Kinetischer Soldat	monster/1	0	.....	.....	5	2
+1254	0x4e6	678	Slate Warrior	Schieferkrieger	monster/1	0	x....	x....	4	3
+1255	0x4e7	334	Electromagnetic Bagworm	Elektromagnetischer Taschenwurm	monster/1	0	xx..x	x...x	4	4
+1256	0x4e8	1057	Rigras Leever	Rigras Leever	monster/1	0	x....	x....	1	1
+1301	0x515	938	Michizure	Michizure	trap/0	0	xxx.x	xxx.x	3	2
+1302	0x516	308	Minor Goblin Official	Geringerer Goblin-Beamter	trap/2	0	x.x..	x.x..	0	1
+1303	0x517	207	Gamble	Glücksspiel	trap/0	0	x.x..	x.x..	0	1
+1304	0x518	714	Attack and Receive	Einstecken und Austeilen	trap/0	0	x.x..	x.x..	2	4
+1305	0x519	167	Solemn Wishes	Feierliche Wünsche	trap/2	0	x....	x....	2	2
+1306	0x51a	414	Skull Invitation	Totenkopfaufforderung	trap/2	0	x....	x....	2	3
+1307	0x51b	588	Bubonic Vermin	Beulenungeziefer	monster/1	0	x....	x....	2	3
+1308	0x51c	514	Dark Bat	Dunkle Fledermaus	monster/0	1	-----	-----	0	0
+1309	0x51d	124	Oni Tank T-34	Oni Panzer T-34	monster/0	1	-----	-----	0	0
+1310	0x51e	159	Overdrive	Overdrive	monster/0	1	-----	-----	0	0
+1311	0x51f	987	Burning Land	Brennendes Land	spell/2	0	x....	x....	0	2
+1312	0x520	527	Cold Wave	Kalte Welle	spell/0	0	x.x..	x.x..	5	1
+1313	0x521	978	Fairy Meteor Crush	Elfenmeteoreinschlag	spell/1	0	xx..x	xx..x	5	3
+1314	0x522	1063	Limiter Removal	Begrenzer-Entferner	spell/2	0	xx...	xx...	1	5
+1315	0x523	969	Rain of Mercy	Regen der Gnade	spell/0	0	x....	x....	0	0
+1317	0x525	379	Shift	Verlagerung	trap/0	0	xxx.x	x.x.x	0	0
+1318	0x526	786	Insect Imitation	Insektenimitation	spell/0	0	xxx.x	xx..x	1	1
+1319	0x527	1096	Dimensionhole	Dimensionsloch	spell/0	0	xx..x	xx..x	1	1
+1320	0x528	376	Ground Collapse	Bodeneinsturz	spell/2	0	x.x.x	x.x.x	1	1
+1321	0x529	895	Magic Drain	Magischer Abfluss	trap/0	0	x.x..	x.x..	3	0
+1322	0x52a	970	Infinite Dismissal	Unbegrenzte Entlassung	trap/2	0	x....	x....	0	3
+1323	0x52b	244	Gravity Bind	Schwerkraftbindung	trap/2	0	x....	x....	2	3
+1324	0x52c	481	Type Zero Magic Crusher	Magischer Vernichter Typ Null	trap/2	0	x.xx.	x.xx.	2	3
+1325	0x52d	1032	Shadow of Eyes	Augenschatten	trap/0	0	xxx.x	x.x..	2	2
+1326	0x52e	616	The Legendary Fisherman	Legendärer Fischer	monster/1	0	.....	.....	6	5
+1327	0x52f	495	Sword Hunter	Schwertjäger	monster/1	0	.....	.....	0	0
+1328	0x530	483	Drill Bug	Bohrkäfer	monster/1	0	x.x..	x....	2	0
+1329	0x531	423	Deepsea Warrior	Tiefseekrieger	monster/1	0	.....	.....	3	5
+1330	0x532	7	Bite Shoes	Beißschuhe	monster/1	0	xx..x	xx..x	1	1
+1331	0x533	452	Spikebot	Stachelroboter	monster/0	1	-----	-----	0	0
+1335	0x537	226	Girochin Kuwagata	Girochin Kuwagata	monster/0	1	-----	-----	0	0
+1336	0x538	727	Hayabusa Knight	Hayabusa-Ritter	monster/1	0	.....	.....	2	2
+1337	0x539	713	Bombardment Beetle	Bombardierkäfer	monster/1	0	xx..x	x...x	2	1
+1338	0x53a	375	4-Starred Ladybug of Doom	4-sterniger Marienkäfer der Verdammung	monster/1	0	xx...	x....	2	1
+1339	0x53b	558	Gradius	Gradius	monster/0	1	-----	-----	2	2
+1340	0x53c	772	Red-Moon Baby	Rotmond-Baby	monster/1	0	x.x.x	.....	0	0
+1341	0x53d	984	Mad Sword Beast	Verrückte Schwertbestie	monster/1	0	.....	.....	2	1
+1342	0x53e	137	Skull Mariner	Totenkopf-Schiff	monster/0	1	-----	-----	0	0
+1343	0x53f	473	The All-Seeing White Tiger	Alles sehender weißer Tiger	monster/0	1	-----	-----	0	0
+1344	0x540	307	Goblin Attack Force	Goblin Angriffstrupp	monster/1	0	.....	.....	4	1
+1345	0x541	380	Island Turtle	Inselschildkröte	monster/0	1	-----	-----	0	0
+1346	0x542	568	Wingweaver	Flügelweber	monster/0	1	-----	-----	0	0
+1347	0x543	147	Science Soldier	Wissenschaftssoldat	monster/0	1	-----	-----	0	0
+1348	0x544	126	Souls of the Forgotten	Seelen der Vergessenen	monster/0	1	-----	-----	0	0
+1349	0x545	367	Dokuroyaiba	Dokuroyaiba	monster/0	1	-----	-----	0	0
+1351	0x547	591	Gearfried the Iron Knight	Gerfried, Eisenritter	monster/1	0	-----	-----	2	1
+1352	0x548	953	Insect Barrier	Insektensperre	spell/2	0	x....	x....	2	1
+1401	0x579	1052	Swordsman of Landstar	Schwertkämpfer von Landstern	monster/0	1	-----	-----	0	0
+1402	0x57a	757	Humanoid Slime	Menschlicher Schleim	monster/0	1	-----	-----	0	0
+1403	0x57b	1095	Worm Drake	Wurmdrache	monster/0	1	-----	-----	0	0
+1404	0x57c	758	Humanoid Worm Drake	Menschlicher  Wurmdrache	monster/2	0	-----	-----	0	1
+1405	0x57d	1060	Revival Jam	Wiederbelebungsschleim	monster/1	0	..xx.	x....	3	1
+1406	0x57e	796	Flying Fish	Fliegender Fisch	monster/0	1	-----	-----	0	0
+1407	0x57f	733	Amphibian Beast	Amphibische Bestie	monster/0	1	-----	-----	0	0
+1408	0x580	384	Shining Abyss	Leuchtender Abgrund	monster/0	1	-----	-----	0	0
+1410	0x582	169	Grand Tiki Elder	Großer ältester Tiki	monster/0	1	-----	-----	3	4
+1411	0x583	173	The Masked Beast	Maskierte Bestie	monster/3	0	-----	-----	0	0
+1412	0x584	982	Melchid the Four-Face Beast	Melchid, Bestie mit vier Gesichtern	monster/0	1	-----	-----	3	5
+1413	0x585	971	Nuvia the Wicked	Nuvia, der Böse	monster/1	0	-----	-----	3	3
+1414	0x586	95	Chosen One	Der Auserwählte	spell/0	0	x.x..	x.x..	3	0
+1415	0x587	389	Mask of Weakness	Maske der Schwäche	trap/0	0	x.x..	x.x..	2	4
+1416	0x588	172	Curse of the Masked Beast	Fluch der maskierten Bestie	spell/3	0	x.x..	x.x..	0	0
+1417	0x589	923	Mask of Dispel	Maske der Furcht	spell/2	0	xx..x	xx..x	4	4
+1418	0x58a	43	Mask of Restrict	Maske der Beschränkung	trap/2	0	x....	x....	7	20
+1419	0x58b	403	Mask of the Accursed	Maske der Verfluchten	spell/1	0	xx..x	xx..x	4	5
+1420	0x58c	213	Mask of Brutality	Maske der Brutalität	spell/1	0	xx..x	xx..x	4	5
+1421	0x58d	361	Return of the Doomed	Rückkehr der Verdammten	spell/0	0	x.xx.	x.x.x	4	1
+1422	0x58e	54	Lightning Blade	Blitzklinge	spell/1	0	xx..x	xx..x	5	7
+1423	0x58f	659	Tornado Wall	Tornadowand	trap/2	0	x.x..	x.x..	7	12
+1424	0x590	999	Fairy Box	Elfenbox	trap/2	0	x.x..	x.x..	5	3
+1425	0x591	272	Torrential Tribute	Reißender Tribut	trap/0	0	xxx..	x.x..	1	2
+1426	0x592	457	Jam Breeding Machine	Schleimbrüter	spell/2	0	x....	x....	2	2
+1427	0x593	951	Infinite Cards	Unbegrenzte Karten	spell/2	0	x....	x....	0	0
+1428	0x594	579	Jam Defender	Schleimverteidiger	trap/2	0	xxx.x	x.x.x	2	3
+1429	0x595	461	Card of Safe Return	Karte d. sicheren Wiederkehr	spell/2	0	x.xx.	x....	1	2
+1430	0x596	1087	Lady Panther	Lady Panther	monster/1	0	x.xx.	x.xx.	3	1
+1431	0x597	928	The Unfriendly Amazon	Unfreundliche Amazone	monster/1	0	.....	.....	0	0
+1432	0x598	26	Amazon Archer	Bogenschießende Amazone	monster/1	0	x.xx.	x.x.x	2	0
+1433	0x599	258	Crimson Sentry	Blutroter Wachposten	monster/1	0	x.xx.	x.xx.	3	0
+1434	0x59a	749	Fire Princess	Feuerprinzessin	monster/1	0	-----	-----	3	2
+1435	0x59b	855	Lady Assailant of Flames	Flammenangreiferin	monster/1	0	x.xx.	x....	2	0
+1436	0x59c	767	Fire Sorcerer	Feuerzauberer	monster/1	0	x.xx.	x.xx.	2	0
+1437	0x59d	498	Spirit of the Breeze	Geist der Brise	monster/1	0	.....	.....	0	1
+1438	0x59e	548	Dancing Fairy	Tanzender Elf	monster/1	0	.....	.....	1	1
+1439	0x59f	744	Fairy Guardian	Elfenwächter	monster/1	0	x.xx.	x.xx.	3	2
+1440	0x5a0	411	Empress Mantis	Kaiserin Mantis	monster/0	1	-----	-----	0	0
+1441	0x5a1	813	Cure Mermaid	Heilende Nixe	monster/1	0	.....	.....	0	1
+1442	0x5a2	746	Hysteric Fairy	Hysterischer Elf	monster/1	0	x.xx.	x.x.x	1	1
+1443	0x5a3	700	Bio-Mage	Bio-Magier	monster/0	1	-----	-----	0	0
+1444	0x5a4	377	The Forgiving Maiden	Nachsichtige Jungfrau	monster/1	0	x.xx.	x.xx.	3	1
+1445	0x5a5	462	St. Joan	Hl. Johanna	monster/2	0	-----	-----	0	1
+1446	0x5a6	537	Marie the Fallen One	Maria, die Gefallene	monster/1	0	.....	.....	3	3
+1447	0x5a7	290	Jar of Greed	Krug der Gier	trap/0	0	x.x.x	x....	0	3
+1448	0x5a8	280	Scroll of Bewitchment	Zauberschriftrolle	spell/1	0	xx..x	xx..x	4	4
+1449	0x5a9	543	United We Stand	Gemeinsam sind wir stark	spell/1	0	xx..x	xx..x	2	3
+1450	0x5aa	910	Mage Power	Magie-Kraft	spell/1	0	xx..x	xx..x	2	3
+1451	0x5ab	362	Offerings to the Doomed	Angebote an die Verdammten	spell/2	0	xx..x	xx..x	1	0
+1501	0x5dd	135	The Portrait's Secret	Geheimnis des Porträts	monster/0	1	-----	-----	0	0
+1502	0x5de	954	The Gross Ghost of Fled Dreams	Grausamer Geist der geflohenen Träume	monster/0	1	-----	-----	0	0
+1503	0x5df	239	Headless Knight	Kopfloser Ritter	monster/0	1	-----	-----	0	0
+1504	0x5e0	1	Earthbound Spirit	Erdgebundener Geist	monster/0	1	-----	-----	0	0
+1505	0x5e1	416	The Earl of Demise	Graf des Untergangs	monster/0	1	-----	-----	0	0
+1506	0x5e2	849	Boneheimer	Knochenheimer	monster/0	1	-----	-----	0	0
+1507	0x5e3	825	Flame Dancer	Flammentänzer	monster/0	1	-----	-----	0	0
+1508	0x5e4	456	Spherous Lady	Sphärische Lady	monster/0	1	-----	-----	0	0
+1509	0x5e5	163	Lightning Conger	Blitz-Meeraal	monster/0	1	-----	-----	0	0
+1510	0x5e6	409	Jowgen the Spiritualist	Jaugen, der Spiritist	monster/1	0	xxxx.	xxxx.	3	3
+1511	0x5e7	1073	Kycoo the Ghost Destroyer	Kycoo, Geistzerstörer	monster/1	0	x.x.x	x....	3	3
+1512	0x5e8	278	Summoner of Illusions	Bote der Illusionen	monster/1	0	x.xx.	x....	2	3
+1513	0x5e9	541	Bazoo the Soul-Eater	Basu, der Seelenfresser	monster/1	0	x.xx.	x.x..	5	3
+1514	0x5ea	513	Dark Necrofear	Dunkle Todesfurcht	monster/1	0	xxx.x	xx..x	14	9
+1515	0x5eb	844	Soul of Purity and Light	Seele der Reinheit und des Lichts	monster/1	0	.....	.....	5	5
+1516	0x5ec	860	Spirit of Flames	Geist der Flammen	monster/1	0	.....	.....	4	6
+1517	0x5ed	935	Aqua Spirit	Wassergeist	monster/1	0	xx.xx	x....	5	6
+1518	0x5ee	63	The Rock Spirit	Felsengeist	monster/1	0	-----	-----	4	6
+1519	0x5ef	155	Garuda the Wind Spirit	Garuda, der Windgeist	monster/1	0	xx.xx	x....	5	6
+1520	0x5f0	405	Gilasaurus	Gilasaurus	monster/1	0	x.x..	x....	7	5
+1521	0x5f1	660	Tornado Bird	Tornadovogel	monster/1	0	xxx.x	x.x.x	2	1
+1522	0x5f2	274	Dreamsprite	Traumkobold	monster/1	0	xx..x	.....	2	2
+1523	0x5f3	515	Zombyra the Dark	Zombyra, die Dunkle	monster/1	0	-----	.....	4	2
+1524	0x5f4	793	Supply	Angebot	monster/1	0	x.x..	x....	2	2
+1525	0x5f5	920	Maryokutai	Maryokutai	monster/1	0	x.xx.	x.x..	5	2
+1526	0x5f6	48	The Last Warrior from Another Planet	Letzter Krieger eines anderen Planeten	monster/2	0	x....	-----	5	7
+1527	0x5f7	553	Collected Power	Gesammelte Kraft	trap/0	0	xxx.x	x.x.x	0	0
+1529	0x5f9	561	Dark Spirit of the Silent	Dunkler Geist der Stille	trap/0	0	xxx.x	x.x.x	2	0
+1530	0x5fa	108	Royal Command	Königlicher Befehl	trap/2	0	x....	x....	7	6
+1531	0x5fb	784	Riryoku Field	Riryoku-Feld	trap/0	0	x.x..	x.x..	3	0
+1532	0x5fc	415	Skull Lair	Totenkopfhöhle	trap/2	0	xxxx.	x.x.x	3	4
+1533	0x5fd	704	Graverobber's Retribution	Grabräubers Strafe	trap/2	0	x....	x....	0	2
+1534	0x5fe	402	Deal of Phantom	Phantomabkommen	trap/0	0	xxx.x	xx..x	4	2
+1535	0x5ff	138	Destruction Punch	Zerstörungshieb	trap/0	0	x.x..	x.x..	1	1
+1536	0x600	952	Blind Destruction	Blinde Zerstörung	trap/2	0	x....	x....	2	2
+1537	0x601	717	The Emperor's Holiday	Kaiser-Feiertag	trap/2	0	x....	x....	1	8
+1538	0x602	33	The Dark Door	Dunkle Tür	spell/2	0	x....	x....	2	0
+1539	0x603	864	Spiritualism	Spiritismus	spell/0	0	xx..x	xx..x	2	4
+1540	0x604	317	Cyclon Laser	Zyklonenlaser	spell/1	0	xx..x	xx..x	8	6
+1545	0x609	123	Bait Doll	Köderpuppe	spell/0	0	xx..x	xx..x	1	1
+1546	0x60a	1028	De-Fusion	Entschmelzung	spell/2	0	xx..x	xx..x	3	1
+1547	0x60b	795	Fusion Gate	Fusionstor	spell/1	0	x.x..	x....	4	6
+1548	0x60c	92	Ekibyo Drakmord	Ekibyo Drakmord	spell/1	0	xx..x	xx..x	5	3
+1549	0x60d	198	Miracle Dig	Wundergrube	spell/0	0	x.x..	x.x..	2	2
+1550	0x60e	644	Dragonic Attack	Drachenangriff	spell/1	0	xx..x	xx..x	4	5
+1551	0x60f	1072	Spirit Elimination	Geisteraustreibung	spell/0	0	x....	x....	3	0
+1552	0x610	128	Vengeful Bog Spirit	Rachsüchtiger Sumpfgeist	spell/2	0	x....	x....	0	3
+1902	0x76e	1106	Scapegoat	Sündenbock	spell/2	0	x.x..	x.x..	4	1

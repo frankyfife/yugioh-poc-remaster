@@ -1,0 +1,32 @@
+# Positivliste: nur eigener Code, Skripte und Doku. Spieldaten, HD-Pakete,
+# Dekompilate, Spielstände, Fremd-Binärdateien und Build-Ausgaben bleiben draußen.
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/requirements.txt
+!/*.py
+!/launcher.pyw
+
+!/src/
+/src/**/out/
+/src/**/*.obj
+/src/**/*.dll
+/src/**/*.lib
+/src/**/*.exp
+/src/**/*.pdb
+
+!/re/
+/re/*
+!/re/NOTES.md
+!/re/show.py
+!/re/run_joey.cmd
+!/re/scripts/
+!/re/fulldeck_new_cards.tsv
+
+!/assets/
+/assets/*
+!/assets/cursor_ref/
+
+__pycache__/
+*.pyc
